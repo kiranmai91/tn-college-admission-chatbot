@@ -1,0 +1,14 @@
+beautifulsoup4
+pandas
+requests
+selenium
+webdriver-manager
+chromadb
+rapidfuzz
+sentence-transformers
+langchain-core
+langgraph
+langchain-groq
+python-dotenv
+fastapi
+uvicorn

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TN Admission Chatbot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/frontend/styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+    <div class="bg-grid"></div>
+
+    <main class="app-shell">
+      <aside class="side-panel">
+        <h1>TN Admission Chatbot</h1>
+        <p>Ask about eligibility, documents, deadlines, and step-by-step admission flow for Tamil Nadu engineering colleges.</p>
+
+       
+
+        <div class="quick-prompts">
+          <h2>Try these</h2>
+          <button class="prompt-btn">Documents required for Easwari Engineering College</button>
+          <button class="prompt-btn">Eligibility for Anna University B.Tech</button>
+          <button class="prompt-btn">Admission steps for VIT Vellore</button>
+          <button class="prompt-btn">Deadlines for Anna University counselling</button>
+        </div>
+      </aside>
+
+      <section class="chat-panel">
+        <header class="chat-header">
+          <div>
+            <strong>Chat</strong>
+            <span>Session-based assistant</span>
+          </div>
+          <button id="new-chat-btn">New Chat</button>
+        </header>
+
+        <div id="chat-log" class="chat-log"></div>
+
+        <form id="chat-form" class="chat-form">
+          <textarea id="message-input" placeholder="Ask your question..." rows="2" required></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="/frontend/app.js"></script>
+  </body>
+</html>
